@@ -1,0 +1,64 @@
+{
+  "mode": "registered_cinematic",
+  "source": "/workspace/scratch/9fc85fb05d99/mice_partial_preview/run_trajectory.npz",
+  "source_sha256": "762702a76ac9e5c2cefd51ecaecb47bbbf854a53aa1fbba47a42fc574fba4c94",
+  "first_saved_pass_time": 0.40625,
+  "selected_endpoint": 0.53125,
+  "camera": [
+    75.0,
+    15.0,
+    0
+  ],
+  "reference": "/workspace/scratch/9fc85fb05d99/Mice_Production_Animations/mice_reference.png",
+  "reference_sha256": "6e8b8460516a35133132d51a06e7b4c2c83d813cfb58fbe73799e57e786390d7",
+  "alignment": {
+    "image_size": [
+      2047,
+      1536
+    ],
+    "cores_pixels_top_left_origin": [
+      [
+        1220,
+        714
+      ],
+      [
+        810,
+        741
+      ]
+    ],
+    "assignment": "galaxy 0/cyan to right core; galaxy 1/pink to left core. Swap with --swap-cores if needed.",
+    "source": "User-supplied Hubble reference image; two-core illustrative alignment only."
+  },
+  "swap_cores": false,
+  "display_style": "density",
+  "reference_opacity": 0.82,
+  "density_display_smoothing": "Fixed 512x384 projected stellar mass bins, Gaussian sigma=1 bin, fixed asinh tone scale; not a synthetic light/PSF model.",
+  "pixel_matrix": [
+    [
+      -969.3031718055365,
+      196.2656250576982
+    ],
+    [
+      -196.2656250576982,
+      -969.3031718055365
+    ]
+  ],
+  "pixel_translation": [
+    1014.5146832796192,
+    -726.2240113546005
+  ],
+  "camera_and_time_freeze_fraction": 0.65,
+  "reference_fade_fraction": [
+    0.7,
+    0.8
+  ],
+  "caveat": "Two-core global similarity registration is illustrative. It does not fit tail morphology or kinematics and does not validate an orbit.",
+  "output": "/workspace/scratch/9fc85fb05d99/mice_rendered/mice_cinematic_overlay.gif",
+  "frames": 210,
+  "fps": 15,
+  "interpolation": "Linear interpolation of saved positions/velocities for display only; no integration.",
+  "note": "Fixed display scales; measurements concern the saved model, not an observational certification.",
+  "delivered_full_trajectory_sha256": "6cf84d6fbb40dbd235a8c163fb377cd7faaa7ca5bc8d8bce066c408fc5d7fc88",
+  "exact_prefix_verified_frames": 47,
+  "reproduction_note": "Rendered from the exact saved prefix of delivered full trajectory; using the full trajectory with the same endpoint reproduces the display."
+}

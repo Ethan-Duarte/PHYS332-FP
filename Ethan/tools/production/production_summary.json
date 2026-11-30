@@ -1,0 +1,13 @@
+{
+  "particles": 98304,
+  "frames": 81,
+  "time_start": 0,
+  "time_end": 1.25,
+  "first_saved_pass_time": 0.40625,
+  "first_saved_pass_separation": 0.30272698402404785,
+  "core_definition": "Median position of original bulge particles, not a bound-core finder",
+  "trajectory_sha256": "6cf84d6fbb40dbd235a8c163fb377cd7faaa7ca5bc8d8bce066c408fc5d7fc88",
+  "render_prefix_verified_frames": 47,
+  "checks": "Finite arrays; strictly increasing saved times; expected counts and endpoint; exact saved-prefix agreement with movie input.",
+  "scope": "Production and rendering integrity checks only; not new physical validation."
+}

@@ -1,0 +1,18 @@
+{
+  "image_size": [
+    2047,
+    1536
+  ],
+  "cores_pixels_top_left_origin": [
+    [
+      1220,
+      714
+    ],
+    [
+      810,
+      741
+    ]
+  ],
+  "assignment": "galaxy 0/cyan to right core; galaxy 1/pink to left core. Swap with --swap-cores if needed.",
+  "source": "User-supplied Hubble reference image; two-core illustrative alignment only."
+}

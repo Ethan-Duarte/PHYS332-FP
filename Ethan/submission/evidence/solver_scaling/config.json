@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "steps": 8,
+  "dt": 0.001953125,
+  "eps": 0.009375,
+  "threads": 4,
+  "source_sha256": "db34d50f26cc83e0a1149c9e2935d8f13ff620cc248b87d4fb004b6fdda41284",
+  "native_source_sha256": {
+    "parallel_direct.py": "8e6b9dca48dbcf2f0d9d67f63ef50f33674a1ab89bf7faa8b20956116462ef01",
+    "fast_barnes_hut.py": "e45ea57d2ad84470e0c3cb552a06b183b019b4a2e365d52546370c16b3e32eb1",
+    "barnes_hut.py": "6e1492e900b02024a7667b64035f9103336c8de485086e3b297a999fc569dbf9"
+  },
+  "harness_sha256": "f9852973dc57084cb8d473d3f6ea28e6379dff46e1a90b5af9d5e538d0e9b8f9",
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "numba": "0.68.1",
+  "machine": "Schmorkleporb",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "seed_interpretation": "Three stratified without-replacement subsamples of one stored progenitor, not independently generated equilibrium galaxies.",
+  "timing": "Same KDK integration loop. Includes initial force and one force per step; excludes JIT, input/output, generation and diagnostics.",
+  "breakdown": "Packing time excludes nested tree build; includes flattening and temporary Python-tree cleanup. Traversal is native compiled monopole kernel. Cleanup is packed-array release.",
+  "concurrency": "Parallel direct uses recorded Numba threads; native BH traversal is serial. Implementation comparison, not equal-parallelism asymptotic proof."
+}
