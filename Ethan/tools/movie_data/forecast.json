@@ -1,0 +1,10 @@
+{
+  "parallel_direct": {
+    "initial_force_seconds": 0.07619347200125048,
+    "force_only_estimated_minutes": 0.3263620384053562
+  },
+  "fast_barnes_hut": {
+    "initial_force_seconds": 0.4436450120010704,
+    "force_only_estimated_minutes": 1.9002794680712516
+  }
+}

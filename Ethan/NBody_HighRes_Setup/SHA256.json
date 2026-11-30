@@ -1,0 +1,15 @@
+{
+  "README.md": "d44574db199fed10b59d49672e2e15a8fd0f278f78c8597615bf8e983f2d82fe",
+  "metrics.py": "e03df43e1d8a9ba589b2e48c7ddd5306176e9819cbbcd90318d588cc97faa56f",
+  "generate_components.py": "3f2935bc491fc0f8358165b3ed7b3f326121f3d1c87e3e6385690d7f210e0cd4",
+  "control_diagnostics.json": "f768306c9590420b0694c9629b53839a3a0e968dc2a6d929b7619486dd9b0e33",
+  "run_highres.ps1": "003b24cb6418f2b6dcd059efc33b378be13839ef63c3919eec25205df2a9d26f",
+  "run_highres.py": "ec40a7be666bbf17e740571334e6f4b816622ebdf14a8d5ee7e095f33f9ea656",
+  "control_projection.npz": "23950700ef6a6f636ec23a745a14b145720096d944e99d914fba9ca9add5adfa",
+  "preview.py": "b49d31dba1ec786634cf6914979a821ef1a890596a75644c838ad2b7957b2bb6",
+  "observed_apertures.json": "f429aaa3be4c70dc63dd84353c7f61e078c9a94cc094933aa028779f545f7322",
+  "snapshot_bridge.c": "3e69e030b9049700b76b347e4ae8c6450aa357688823a9dacd19ef9e199eeb21",
+  "hst.jpg": "d676ccca393997fe6c856fe7ca3ea2dbd7c26df85a93aaccf361b5d009e30857",
+  "CHECKPOINT.md": "4b9667cc4cce6f5d44d480de0610bbe51cb386e40dc3b89bcf2d4eb70c0c87fa",
+  "control_initial.npz": "a12ba3f50ed0c4028d2bd30d0e8358f2e4c74a7ef07e1c7aeb20fb91250af630"
+}

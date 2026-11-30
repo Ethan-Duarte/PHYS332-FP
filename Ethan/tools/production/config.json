@@ -1,0 +1,268 @@
+{
+  "setup": "Mice production encounter",
+  "purpose": "Presentation production, not a new validation campaign",
+  "source": "/workspace/scratch/9fc85fb05d99/PHYS332_Cleaned_Project/PHYS332-FP/Ethan/assets/initial_conditions/final_stellar_initial.npz",
+  "source_sha256": "db34d50f26cc83e0a1149c9e2935d8f13ff620cc248b87d4fb004b6fdda41284",
+  "source_metadata": {
+    "setup": "Mice geometry trial",
+    "backend": "Zeno treecode_dp",
+    "source": {
+      "backend": "Zeno reference, experimental moment adjustment",
+      "epsilon": 0.009375,
+      "construction_force_model": {
+        "kernel": "plummer",
+        "epsilon": 0.009375,
+        "G": 1.0
+      },
+      "model_id": "zeno_reference_bdh_size_screen_v1",
+      "equilibrium_status": "unvalidated reduced-particle geometry screen",
+      "adjustment": {
+        "method": "vertical Jeans second moment in softened reference field",
+        "assumption": "zero R-z stress; separable initial vertical sampling",
+        "factor_min": 0.876929940375152,
+        "factor_max": 7.725493769674941,
+        "status": "experimental candidate; full DF and live stability unverified"
+      },
+      "source_sha256": "93d075ff06b54064badbc9ae1c8a87a4dab076fbaf8cfda6b77b6730d5895c53",
+      "frame": "unchanged model origin; no recentering",
+      "note": "Spheroid particles unchanged; not a reproduction of the original paper",
+      "parent_model_id": "zeno_reference_bdh_v1",
+      "size_screen": {
+        "scale": 1.25,
+        "seed": 1234,
+        "source_sha256": "ab94e9df11dd927b57e7b05c2b3f9c180bdede086b45fa1d56dc7603d1cdaf0f",
+        "source_model": {
+          "backend": "Zeno reference, experimental moment adjustment",
+          "epsilon": 0.0075,
+          "construction_force_model": {
+            "kernel": "plummer",
+            "epsilon": 0.0075,
+            "G": 1.0
+          },
+          "model_id": "zeno_reference_bdh_v1",
+          "equilibrium_status": "unvalidated",
+          "adjustment": {
+            "method": "vertical Jeans second moment in softened reference field",
+            "assumption": "zero R-z stress; separable initial vertical sampling",
+            "factor_min": 0.876929940375152,
+            "factor_max": 7.725493769674941,
+            "status": "experimental candidate; full DF and live stability unverified"
+          },
+          "source_sha256": "93d075ff06b54064badbc9ae1c8a87a4dab076fbaf8cfda6b77b6730d5895c53",
+          "frame": "unchanged model origin; no recentering",
+          "note": "Spheroid particles unchanged; not a reproduction of the original paper"
+        },
+        "counts": {
+          "0": 3072,
+          "1": 1024,
+          "2": 4096
+        },
+        "transformation": "All components: x -> s*x; v -> v/sqrt(s); epsilon -> s*epsilon; component masses unchanged.",
+        "internal_time_scale_factor": 1.3975424859373686,
+        "sampling": "Same selected particle IDs at every scale; reduced counts increase finite-particle noise.",
+        "interpretation": "Whole-galaxy size relative to fixed encounter orbit; changes halo and bulge as well as disk. Not a disk-only experiment or preserved-equilibrium certification."
+      }
+    },
+    "source_sha256": "a259ae858b7385a05eeaa2ffb83b5bdc55c95950180e502a0059695f3eeeafce",
+    "sampling": "Nested distinct parent stellar sampling; original halo positions, velocities and masses retained before common recentering.",
+    "eps": 0.009375,
+    "dt": 0.001953125,
+    "theta": 0.7,
+    "usequad": true,
+    "duration": 1.25,
+    "save_every": 8,
+    "nominal_separation": 1.0,
+    "nominal_pericenter": 0.2,
+    "orientations": [
+      [
+        25.0,
+        96.86989764584402
+      ],
+      [
+        40.0,
+        186.86989764584402
+      ]
+    ],
+    "reference_pericenter_angle_deg": 126.86989764584402,
+    "removed_disk_position": [
+      -0.0003585796347394357,
+      9.101494569586684e-05,
+      -6.414242972626474e-05
+    ],
+    "removed_disk_velocity": [
+      0.006917701260396301,
+      0.001118037906251192,
+      0.005692471453955881
+    ],
+    "caveat": "Moment-adjusted Identikit-style progenitors with Barnes-inspired orbit. Not an exact published fit or validated live equilibrium.",
+    "references": [
+      "https://arxiv.org/abs/astro-ph/0402248",
+      "https://arxiv.org/abs/0811.3039",
+      "https://github.com/joshuabarnes/zeno"
+    ],
+    "tree_command": [
+      "/home/whisky/nbody-tools/zeno-reference/bin/treecode_dp",
+      "in=/mnt/c/Users/Eef/MY SHIT/Documents/PHYS332-FP/Ethan/results/tail_search_16k_20261119_073901/orbit_s1p25_rp0p20/initial.snap",
+      "out=/mnt/c/Users/Eef/MY SHIT/Documents/PHYS332-FP/Ethan/results/tail_search_16k_20261119_073901/orbit_s1p25_rp0p20/encounter.snap",
+      "save=/mnt/c/Users/Eef/MY SHIT/Documents/PHYS332-FP/Ethan/results/tail_search_16k_20261119_073901/orbit_s1p25_rp0p20/state_%d",
+      "log=/mnt/c/Users/Eef/MY SHIT/Documents/PHYS332-FP/Ethan/results/tail_search_16k_20261119_073901/orbit_s1p25_rp0p20/tree.log",
+      "eps=0.009375",
+      "theta=0.7",
+      "usequad=true",
+      "dtime=0.001953125",
+      "tstop=1.25",
+      "dtout=0.015625",
+      "outputs=Mass,Position,Velocity"
+    ],
+    "solver_sha256": "7b4fbf5defc2eedef45f9069728476c3c40ba10cb7b92760e97282754d3e6b81",
+    "halo_resolution_diagnostic": {
+      "parent_full_encounter_sha256": "72ff7ea0905ec0c9982ff241abb699ffe2fc6c04f6e1492c6b31d07eb57ba714",
+      "baseline_encounter_sha256": "48874f7c0bd98a2d2c62cb65fe5aa6a809adcd4861b7593b2258b899f0eda7d8",
+      "parent_candidate_sha256": "ab94e9df11dd927b57e7b05c2b3f9c180bdede086b45fa1d56dc7603d1cdaf0f",
+      "galaxy_particles": 36864,
+      "disk_particles": 3072,
+      "bulge_particles": 1024,
+      "halo_particles": 32768,
+      "halo_particle_mass_factor": 0.125,
+      "unchanged_stellar_positions_velocities_masses": true,
+      "interpretation": "One existing same-parent halo realization at higher resolution; disk and bulge exactly retained before uniform recentering. Not an independent-seed ensemble or production certification."
+    },
+    "validation_parent_model_id": "ab94e9df11dd927b57e7b05c2b3f9c180bdede086b45fa1d56dc7603d1cdaf0f",
+    "final_stellar_resolution_control": {
+      "baseline_sha256": "abb30a0cfcfc79a563566bc59897f5fda298d129ccb071840c1788db0ee30aa4",
+      "parent_trajectory_sha256": "72ff7ea0905ec0c9982ff241abb699ffe2fc6c04f6e1492c6b31d07eb57ba714",
+      "parent_candidate_sha256": "ab94e9df11dd927b57e7b05c2b3f9c180bdede086b45fa1d56dc7603d1cdaf0f",
+      "seed": 20261120,
+      "components": [
+        {
+          "component": 0,
+          "old_count": 3072,
+          "new_count": 12288,
+          "retained_original_particles": 3072,
+          "new_distinct_parent_particles": 9216,
+          "max_parent_position_match_error": 1.1576884555241514e-07,
+          "max_parent_velocity_match_error": 1.9470568826558512e-07
+        },
+        {
+          "component": 1,
+          "old_count": 1024,
+          "new_count": 4096,
+          "retained_original_particles": 1024,
+          "new_distinct_parent_particles": 3072,
+          "max_parent_position_match_error": 6.575594263521977e-07,
+          "max_parent_velocity_match_error": 1.9584600040558978e-07
+        }
+      ],
+      "halo_state_unchanged_before_common_recenter": true,
+      "particle_counts": [
+        12288,
+        4096,
+        32768
+      ],
+      "eps": 0.009375,
+      "dt": 0.001953125,
+      "theta": 0.7,
+      "duration": 1.25,
+      "save_every": 8,
+      "interpretation": "Single matched-parent stellar sampling comparison. Not a seed ensemble, exact DF, or automatic equilibrium certification."
+    },
+    "current_component_counts": {
+      "disk": 12288,
+      "bulge": 4096,
+      "halo": 32768
+    },
+    "validation_mode": "isolate",
+    "note": "Final planned isolated validation run; no orbital parameter change. Historical source counts describe ancestors, not this current snapshot."
+  },
+  "eps": 0.009375,
+  "dt": 0.001953125,
+  "theta": 0.7,
+  "usequad": true,
+  "G": 1.0,
+  "duration": 1.25,
+  "save_every": 8,
+  "nominal_separation": 1.0,
+  "nominal_pericenter": 0.2,
+  "nominal_eccentricity": 1.0,
+  "mass_ratio": 1.0,
+  "orientations": [
+    [
+      25.0,
+      96.86989764584402
+    ],
+    [
+      40.0,
+      186.86989764584402
+    ]
+  ],
+  "reference_pericenter_angle_deg": 126.86989764584402,
+  "node_offsets_from_reference_pericenter_deg": [
+    -30.0,
+    60.0
+  ],
+  "geometry_checks": [
+    {
+      "galaxy": 0,
+      "measured_inclination_deg": 24.999999999999613,
+      "spin_unit_vector": [
+        0.4195839991387374,
+        0.05055158576611804,
+        0.9063077870366528
+      ],
+      "node_angle_deg": 96.86989764584402,
+      "relative_internal_kinetic_change": 0.0
+    },
+    {
+      "galaxy": 1,
+      "measured_inclination_deg": 39.99999999999992,
+      "spin_unit_vector": [
+        -0.07688719566123339,
+        0.6381726022870965,
+        0.7660444431189789
+      ],
+      "node_angle_deg": 186.86989764584402,
+      "relative_internal_kinetic_change": 0.0
+    }
+  ],
+  "canonical_rotation": [
+    [
+      0.9077528946663864,
+      -0.023666172950881834,
+      -0.4188371932895349
+    ],
+    [
+      0.0,
+      -0.9984074350149866,
+      0.05641448135714401
+    ],
+    [
+      -0.4195052827138131,
+      -0.05121040875305037,
+      -0.9063072391912963
+    ]
+  ],
+  "canonicalization": "Rigid rotation of all components using measured disk angular momentum; internal distances/velocities retained.",
+  "centering": "Whole-galaxy mass center and bulk velocity removed before barycentric placement.",
+  "sampling": "Same selected finite-N realization placed twice; not two independent seed realizations.",
+  "geometry_convention": "Rz(node) Rx(inclination) applied to a measured +z spin. node=point-mass reference periapsis azimuth + recorded offset. These offsets are not silently equated to published omega.",
+  "caveat": "Collisionless reference-style progenitors with residual isolated evolution. Mice-inspired geometry, not an exact published or observationally validated fit.",
+  "references": [
+    "https://arxiv.org/abs/astro-ph/0402248",
+    "https://arxiv.org/abs/0811.3039"
+  ],
+  "tree_command": [
+    "/workspace/scratch/9fc85fb05d99/zeno-audit-source/bin/treecode_dp",
+    "in=/workspace/scratch/9fc85fb05d99/mice_selected_production/initial.snap",
+    "out=/workspace/scratch/9fc85fb05d99/mice_selected_production/encounter.snap",
+    "save=/workspace/scratch/9fc85fb05d99/mice_selected_production/state_%d",
+    "log=/workspace/scratch/9fc85fb05d99/mice_selected_production/tree.log",
+    "eps=0.009375",
+    "theta=0.7",
+    "usequad=true",
+    "dtime=0.001953125",
+    "tstop=1.25",
+    "dtout=0.015625",
+    "outputs=Mass,Position,Velocity"
+  ],
+  "solver_sha256": "17db2858c6eedce02eee67388468aa069bdc3407cd722a3e64f9a533c735a671"
+}

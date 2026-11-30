@@ -1,0 +1,16 @@
+{
+  "mode": "initial_geometry",
+  "source": "/workspace/scratch/9fc85fb05d99/mice_selected_production/prepared_trajectory.npz",
+  "source_sha256": "510da0097156517cf372aa09da0f189538e3e428c26984ae4b75baa23957d60e",
+  "interpolation": "No dynamics interpolation: fixed initial-state orientation glyphs with a moving camera.",
+  "glyph_radius": 0.3125,
+  "measured_inclinations_deg": [
+    24.999999999999627,
+    39.99999999999996
+  ],
+  "paths": "Point-mass reference only, not live integrated core trajectories.",
+  "output": "/workspace/scratch/9fc85fb05d99/mice_rendered/mice_initial_geometry.gif",
+  "frames": 150,
+  "fps": 15,
+  "note": "Fixed display scales; measurements concern the saved model, not an observational certification."
+}

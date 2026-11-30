@@ -39,6 +39,10 @@ def load(path,snapshot=False):
         c=np.asarray(d['component']) if 'component' in d else np.full(len(m),-1)
         g=np.asarray(d['galaxy']) if 'galaxy' in d else np.zeros(len(m),dtype=int)
         meta=json.loads(str(d['metadata'].item())) if 'metadata' in d else {}
+    if snapshot and t.ndim == 0:
+        t = t.reshape(1)
+    if t.ndim != 1:
+        raise ValueError('Expected a one-dimensional time array')
     if len(m)==0 or m.ndim!=1 or x.shape!=(len(t),len(m),3) or v.shape!=x.shape:raise ValueError('Expected x,v [frames,N,3]; m [N]')
     if t.ndim!=1 or len(t)==0 or np.any(np.diff(t)<=0):raise ValueError('Times must be strictly increasing')
     if c.shape!=m.shape or g.shape!=m.shape:raise ValueError('Labels must have shape [N]')

@@ -1,0 +1,301 @@
+{
+  "old": {
+    "trajectory": "i15",
+    "frame": 206,
+    "t": 3.21875,
+    "physical_reflection_orbit_z": false,
+    "role_to_particle_id": {
+      "B_curved_cyan": 0,
+      "A_straight_pink": 1
+    },
+    "camera_az_deg": 75.15968894958496,
+    "camera_el_deg": 11.246898651123047,
+    "world_to_view_rows_right_up_toward": [
+      [
+        -0.7829533269004408,
+        0.31750423599237393,
+        -0.5349534073379013
+      ],
+      [
+        -0.5691036947750016,
+        -0.018320886759301512,
+        0.8220616337609941
+      ],
+      [
+        0.25120723016858765,
+        0.9480798517188579,
+        0.1950372330499358
+      ]
+    ],
+    "world_to_display_px": [
+      [
+        -198.71710934627723,
+        80.58401671447992,
+        -135.7736037242062
+      ],
+      [
+        144.44110173422231,
+        4.6499242450141915,
+        -208.64297519772225
+      ]
+    ],
+    "display_translation_xy_down": [
+      426.67094010731944,
+      456.46346931523743
+    ],
+    "age_myr": 274.3096071732955,
+    "projected_sep_kpc": 22.830224193450785,
+    "train": 50.3,
+    "holdout": 49.92166666666667,
+    "dv_nuclei": -88.02169761977567,
+    "dv_tail_stellar": -129.17737686065078,
+    "n_tail": 1,
+    "individual_tail_dv_range_kms": [
+      -129.1773768606508,
+      -129.1773768606508
+    ],
+    "far_tail_85_95arcsec_n": 0,
+    "far_tail_mean_recession_kms": null,
+    "disk_B_receding_first_harmonic_pa_deg": 168.70716979247015,
+    "disk_B_axis_mod180": 168.70716979247015,
+    "n_B_disk": 746,
+    "metrics": {
+      "straight": {
+        "cuts": 6,
+        "supported": 5,
+        "median_abs_offset_supported_px": 37.44010384679348,
+        "counts": [
+          42,
+          26,
+          15,
+          12,
+          7,
+          2
+        ]
+      },
+      "curved": {
+        "cuts": 5,
+        "supported": 5,
+        "median_abs_offset_supported_px": 51.41024153068503,
+        "counts": [
+          35,
+          21,
+          23,
+          28,
+          29
+        ]
+      }
+    }
+  },
+  "reference_i15": {
+    "trajectory": "i15",
+    "frame": 178,
+    "t": 2.78125,
+    "physical_reflection_orbit_z": true,
+    "role_to_particle_id": {
+      "B_curved_cyan": 1,
+      "A_straight_pink": 0
+    },
+    "camera_az_deg": 84.330008274992,
+    "camera_el_deg": 7.1326343904176275,
+    "world_to_view_rows_right_up_toward": [
+      [
+        0.9123206367007468,
+        -0.1390128420262865,
+        0.3851577411940706
+      ],
+      [
+        0.3975680913531979,
+        0.07552125164882383,
+        -0.9144594869578259
+      ],
+      [
+        0.09803401750269733,
+        0.9874066894148377,
+        0.12416666666666665
+      ]
+    ],
+    "world_to_display_px": [
+      [
+        337.8066828306201,
+        -51.472547201801575,
+        142.61308325746103
+      ],
+      [
+        -147.20828701738256,
+        -27.963396284626427,
+        338.59863894928054
+      ]
+    ],
+    "display_translation_xy_down": [
+      439.5679453278274,
+      455.65063842492765
+    ],
+    "age_myr": 171.9006871619318,
+    "projected_sep_kpc": 15.649080523484235,
+    "train": 16.68,
+    "holdout": 16.66,
+    "dv_nuclei": 151.73232750303652,
+    "dv_tail_stellar": 133.08749070897994,
+    "n_tail": 10,
+    "individual_tail_dv_range_kms": [
+      107.82443450854699,
+      156.69144512147858
+    ],
+    "far_tail_85_95arcsec_n": 40,
+    "far_tail_mean_recession_kms": 199.88917721758565,
+    "disk_B_receding_first_harmonic_pa_deg": 347.92700950513796,
+    "disk_B_axis_mod180": 167.92700950513796,
+    "n_B_disk": 863,
+    "metrics": {
+      "straight": {
+        "cuts": 6,
+        "supported": 6,
+        "median_abs_offset_supported_px": 7.086050341801922,
+        "counts": [
+          52,
+          41,
+          27,
+          16,
+          32,
+          17
+        ]
+      },
+      "curved": {
+        "cuts": 5,
+        "supported": 5,
+        "median_abs_offset_supported_px": 17.13667673784093,
+        "counts": [
+          20,
+          28,
+          48,
+          35,
+          29
+        ]
+      }
+    }
+  },
+  "preferred_i20": {
+    "trajectory": "i20",
+    "frame": 177,
+    "t": 2.765625,
+    "physical_reflection_orbit_z": true,
+    "role_to_particle_id": {
+      "B_curved_cyan": 1,
+      "A_straight_pink": 0
+    },
+    "camera_az_deg": 83.99305332500079,
+    "camera_el_deg": 7.1156678586741355,
+    "world_to_view_rows_right_up_toward": [
+      [
+        0.929983450300513,
+        -0.14049858434423143,
+        0.3396924049260155
+      ],
+      [
+        0.35262927318354836,
+        0.07992498926328262,
+        -0.9323436017827905
+      ],
+      [
+        0.10384304435635386,
+        0.9868496055065995,
+        0.12387283096092293
+      ]
+    ],
+    "world_to_display_px": [
+      [
+        331.00644308295284,
+        -50.00727340572185,
+        120.90578027009056
+      ],
+      [
+        -125.51036408841009,
+        -28.4474808674644,
+        331.84648528696533
+      ]
+    ],
+    "display_translation_xy_down": [
+      438.91752356958455,
+      456.4791063594908
+    ],
+    "age_myr": 168.24322573295456,
+    "projected_sep_kpc": 16.27977266876309,
+    "train": 14.82,
+    "holdout": 16.643333333333334,
+    "dv_nuclei": 164.3917107375915,
+    "dv_tail_stellar": 134.48922105246083,
+    "n_tail": 23,
+    "individual_tail_dv_range_kms": [
+      94.70344657415882,
+      168.17906504881395
+    ],
+    "far_tail_85_95arcsec_n": 26,
+    "far_tail_mean_recession_kms": 204.83430746441246,
+    "disk_B_receding_first_harmonic_pa_deg": 343.6374000848044,
+    "disk_B_axis_mod180": 163.63740008480443,
+    "n_B_disk": 886,
+    "metrics": {
+      "straight": {
+        "cuts": 6,
+        "supported": 6,
+        "median_abs_offset_supported_px": 5.540838581259209,
+        "counts": [
+          79,
+          44,
+          32,
+          25,
+          21,
+          6
+        ]
+      },
+      "curved": {
+        "cuts": 5,
+        "supported": 5,
+        "median_abs_offset_supported_px": 11.262469693549377,
+        "counts": [
+          20,
+          17,
+          53,
+          33,
+          40
+        ]
+      }
+    }
+  },
+  "measurement": {
+    "display_width": 900,
+    "pixels_between_core_anchors": 146.69403950200123,
+    "core_arcsec": 36.08516378695011,
+    "core_separation_kpc": 15.877472066258049,
+    "old_landmark_offsets": [
+      {
+        "tail": "curved",
+        "x": 235.3739837398374,
+        "below_measured_ridge_px": 103.36273384731498
+      },
+      {
+        "tail": "curved",
+        "x": 150.0081300813008,
+        "below_measured_ridge_px": 105.32083192418293
+      },
+      {
+        "tail": "curved",
+        "x": 72.77235772357723,
+        "below_measured_ridge_px": 72.48441794923235
+      },
+      {
+        "tail": "straight",
+        "x": 666.2682926829268,
+        "below_measured_ridge_px": -0.22871571465424267
+      },
+      {
+        "tail": "straight",
+        "x": 786.1869918699186,
+        "below_measured_ridge_px": 8.840966438336466
+      }
+    ],
+    "smoothing_3px_vs_5px_max_abs_px": 2,
+    "north_clockwise_from_up_deg": 62.2800531136814
+  }
+}

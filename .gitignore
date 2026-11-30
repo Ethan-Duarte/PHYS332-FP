@@ -1,0 +1,8 @@
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+*.nbc
+*.nbi
+/Ethan/results/
+/Ethan/NBody_Submission_Cleanup/
+/Ethan/NBody_Submission_Cleanup.zip

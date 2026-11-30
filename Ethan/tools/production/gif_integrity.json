@@ -1,0 +1,52 @@
+[
+  {
+    "file": "direct_delta_v_bh.gif",
+    "frames": 120,
+    "size": [
+      1440,
+      520
+    ],
+    "duration_seconds": 9.6,
+    "bytes": 6202977
+  },
+  {
+    "file": "direct_delta_v_bh_edge.gif",
+    "frames": 120,
+    "size": [
+      1440,
+      520
+    ],
+    "duration_seconds": 9.6,
+    "bytes": 3410309
+  },
+  {
+    "file": "mice_cinematic_model_only.gif",
+    "frames": 137,
+    "size": [
+      1024,
+      768
+    ],
+    "duration_seconds": 13.04,
+    "bytes": 13968261
+  },
+  {
+    "file": "mice_cinematic_overlay.gif",
+    "frames": 159,
+    "size": [
+      1024,
+      768
+    ],
+    "duration_seconds": 12.91,
+    "bytes": 27115144
+  },
+  {
+    "file": "mice_initial_geometry.gif",
+    "frames": 150,
+    "size": [
+      1280,
+      720
+    ],
+    "duration_seconds": 9.0,
+    "bytes": 3627701
+  }
+]

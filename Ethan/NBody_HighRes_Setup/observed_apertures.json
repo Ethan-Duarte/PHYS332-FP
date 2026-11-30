@@ -1,0 +1,78 @@
+[
+  {
+    "aperture_arcsec": 5,
+    "n": 1220,
+    "model_screen_deg": 44.82349657814916,
+    "image_screen_deg": 94.62265037262816,
+    "model_pa_deg": 17.10354969183055,
+    "hst_rgb_pa_deg": 66.90270348630955,
+    "axis_ratio_model": 0.5167434532267924,
+    "axis_ratio_hst": 0.9834965928206237,
+    "difference_deg": -49.799153794479,
+    "resampled_particle_only_68_deg": [
+      -0.9897133961007591,
+      1.0875208937501004
+    ],
+    "sensitivity_over_color_and_center_deg": [
+      -72.2830288692526,
+      -6.03772913615785
+    ]
+  },
+  {
+    "aperture_arcsec": 10,
+    "n": 1876,
+    "model_screen_deg": 42.48280052869194,
+    "image_screen_deg": 31.064531981476705,
+    "model_pa_deg": 14.76285364237333,
+    "hst_rgb_pa_deg": 3.344585095158095,
+    "axis_ratio_model": 0.35891236720075165,
+    "axis_ratio_hst": 0.8672045137123436,
+    "difference_deg": 11.418268547215234,
+    "resampled_particle_only_68_deg": [
+      -0.5834351091074029,
+      0.50289787031971
+    ],
+    "sensitivity_over_color_and_center_deg": [
+      10.2999714125514,
+      12.947559940376436
+    ]
+  },
+  {
+    "aperture_arcsec": 15,
+    "n": 2258,
+    "model_screen_deg": 40.73862763821029,
+    "image_screen_deg": 29.415350348818862,
+    "model_pa_deg": 13.01868075189168,
+    "hst_rgb_pa_deg": 1.695403462500252,
+    "axis_ratio_model": 0.3229142101567502,
+    "axis_ratio_hst": 0.7567843186413811,
+    "difference_deg": 11.323277289391427,
+    "resampled_particle_only_68_deg": [
+      -0.544601164740626,
+      0.49227200527250925
+    ],
+    "sensitivity_over_color_and_center_deg": [
+      10.83924643229497,
+      11.95460557401276
+    ]
+  },
+  {
+    "aperture_arcsec": 20,
+    "n": 2384,
+    "model_screen_deg": 38.1066791246414,
+    "image_screen_deg": 28.94654019502258,
+    "model_pa_deg": 10.386732238322793,
+    "hst_rgb_pa_deg": 1.2265933087039684,
+    "axis_ratio_model": 0.32022564117967733,
+    "axis_ratio_hst": 0.6843059614048105,
+    "difference_deg": 9.160138929618824,
+    "resampled_particle_only_68_deg": [
+      -0.5558609784377563,
+      0.5900634598192878
+    ],
+    "sensitivity_over_color_and_center_deg": [
+      8.896077621050978,
+      9.44917317026571
+    ]
+  }
+]

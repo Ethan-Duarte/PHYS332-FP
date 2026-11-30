@@ -1,0 +1,114 @@
+{
+  "particles": 65536,
+  "counts_per_host": [
+    12288,
+    4096,
+    16384
+  ],
+  "initial_sha256": "0ff5635fb41d99b3c33ba7e81e1abfde0b41cb157d001a284cb7d8ec9e930b64",
+  "control_sha256": "a12ba3f50ed0c4028d2bd30d0e8358f2e4c74a7ef07e1c7aeb20fb91250af630",
+  "tree_sha256": "7b4fbf5defc2eedef45f9069728476c3c40ba10cb7b92760e97282754d3e6b81",
+  "command": [
+    "/home/whisky/nbody-tools/zeno-reference/bin/treecode_dp",
+    "in=/tmp/mice-highres-6rizu3u3/initial.snap",
+    "out=/mnt/c/Users/Eef/MY SHIT/Documents/PHYS332-FP/Ethan/results/mice_highres_20261129_193253/encounter.snap",
+    "dtime=.001953125",
+    "tstop=3.25",
+    "dtout=.015625",
+    "eps=.0075",
+    "theta=.5",
+    "usequad=true",
+    "options=bh86",
+    "outputs=Mass,Position,Velocity"
+  ],
+  "camera": {
+    "trajectory": "i20",
+    "frame": 177,
+    "t": 2.765625,
+    "physical_reflection_orbit_z": true,
+    "role_to_particle_id": {
+      "B_curved_cyan": 1,
+      "A_straight_pink": 0
+    },
+    "camera_az_deg": 83.99305332500079,
+    "camera_el_deg": 7.1156678586741355,
+    "world_to_view_rows_right_up_toward": [
+      [
+        0.929983450300513,
+        -0.14049858434423143,
+        0.3396924049260155
+      ],
+      [
+        0.35262927318354836,
+        0.07992498926328262,
+        -0.9323436017827905
+      ],
+      [
+        0.10384304435635386,
+        0.9868496055065995,
+        0.12387283096092293
+      ]
+    ],
+    "world_to_display_px": [
+      [
+        331.00644308295284,
+        -50.00727340572185,
+        120.90578027009056
+      ],
+      [
+        -125.51036408841009,
+        -28.4474808674644,
+        331.84648528696533
+      ]
+    ],
+    "display_translation_xy_down": [
+      438.91752356958455,
+      456.4791063594908
+    ],
+    "age_myr": 168.24322573295456,
+    "projected_sep_kpc": 16.27977266876309,
+    "train": 14.82,
+    "holdout": 16.643333333333334,
+    "dv_nuclei": 164.3917107375915,
+    "dv_tail_stellar": 134.48922105246083,
+    "n_tail": 23,
+    "individual_tail_dv_range_kms": [
+      94.70344657415882,
+      168.17906504881395
+    ],
+    "far_tail_85_95arcsec_n": 26,
+    "far_tail_mean_recession_kms": 204.83430746441246,
+    "disk_B_receding_first_harmonic_pa_deg": 343.6374000848044,
+    "disk_B_axis_mod180": 163.63740008480443,
+    "n_B_disk": 886,
+    "metrics": {
+      "straight": {
+        "cuts": 6,
+        "supported": 6,
+        "median_abs_offset_supported_px": 5.540838581259209,
+        "counts": [
+          79,
+          44,
+          32,
+          25,
+          21,
+          6
+        ]
+      },
+      "curved": {
+        "cuts": 5,
+        "supported": 5,
+        "median_abs_offset_supported_px": 11.262469693549377,
+        "counts": [
+          20,
+          17,
+          53,
+          33,
+          40
+        ]
+      }
+    }
+  },
+  "construction": "Fresh Zeno samples with original approximate isothermal-sheet vertical velocities. Same realization reused in both galaxies.",
+  "note": "New particle realization; match to the low-N morphology must be checked. Progenitor equilibrium remains unvalidated."
+}
